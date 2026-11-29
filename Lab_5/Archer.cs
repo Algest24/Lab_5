@@ -1,16 +1,19 @@
 ﻿using System;
 
-public class Archer : Character
+namespace Lab5
 {
-    public int Accuracy { get; set; }
-
-    public Archer(string name, double health, int level, int accuracy) : base(name, health, level)
+    public class Archer : Character
     {
-        Accuracy = accuracy;
-    }
+        public int Accuracy { get; set; }
 
-    public override string GetInfo()
-    {
-        return $"[Лучник] {Name}: HP {Health}, уровень {Level}, точность {Accuracy}";
+        public Archer(string name, double health, int level, int accuracy) : base(name, health, level)
+        {
+            Accuracy = accuracy;
+        }
+
+        public override string GetInfo()
+        {
+            return $"[Лучник] {Name}: HP {Health}, уровень {Level}, точность {Accuracy}";
+        }
     }
 }

@@ -1,35 +1,38 @@
 ﻿using System;
 
-public abstract class Character
+namespace Lab5
 {
-    private string _name;
-    private double _health;
-    private int _level;
-
-    protected Character(string name, double health, int level)
+    public abstract class Character
     {
-        _name = name;
-        _health = health;
-        _level = level;
-    }
+        private string _name;
+        private double _health;
+        private int _level;
 
-    public string Name
-    {
-        get { return _name; }
-        set { _name = value; }
-    }
+        protected Character(string name, double health, int level)
+        {
+            _name = name;
+            _health = health;
+            _level = level;
+        }
 
-    public int Health
-    {
-        get { return _health; }
-        set { _health = value; }
-    }
+        public string Name
+        {
+            get { return _name; }
+            set { _name = value; }
+        }
 
-    public int Level
-    {
-        get { return _level; }
-        set { _level = value; }
-    }
+        public int Health
+        {
+            get { return _health; }
+            set { _health = value; }
+        }
 
-    public abstract string GetInfo();
+        public int Level
+        {
+            get { return _level; }
+            set { _level = value; }
+        }
+
+        public abstract string GetInfo();
+    }
 }

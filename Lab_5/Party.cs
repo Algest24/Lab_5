@@ -1,31 +1,34 @@
 ﻿using System;
 
-public class Party
+namespace Lab5
 {
-    private List<Character> _members = new List<Character>();
-
-    public string Name { get; set; }
-
-    public Party(string name)
+    public class Party
     {
-        Name = name;
-    }
+        private List<Character> _members = new List<Character>();
 
-    public void AddMember(Character character)
-    {
-        _members.Add(character);
-    }
+        public string Name { get; set; }
 
-    public List<Character> GetMembers()
-    {
-        return _members;
-    }
+        public Party(string name)
+        {
+            Name = name;
+        }
 
-    public int TotalHealth()
-    {
-        int sum = 0;
-        foreach (Character c in _members)
-            sum += c.Health;
-        return sum;
+        public void AddMember(Character character)
+        {
+            _members.Add(character);
+        }
+
+        public List<Character> GetMembers()
+        {
+            return _members;
+        }
+
+        public int TotalHealth()
+        {
+            int sum = 0;
+            foreach (Character c in _members)
+                sum += c.Health;
+            return sum;
+        }
     }
 }

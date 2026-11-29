@@ -1,16 +1,19 @@
 ﻿using System;
 
-public class Warrior : Character
+namespace Lab5
 {
-    public int Strength { get; set; }
-
-    public Warrior(string name, double health, int level, int strength) : base(name, health, level)
+    public class Warrior : Character
     {
-        Strength = strength;
-    }
+        public int Strength { get; set; }
 
-    public override string GetInfo()
-    {
-        return $"[Воин] {Name}: HP {Health}, уровень {Level}, сила {Strength}";
+        public Warrior(string name, double health, int level, int strength) : base(name, health, level)
+        {
+            Strength = strength;
+        }
+
+        public override string GetInfo()
+        {
+            return $"[Воин] {Name}: HP {Health}, уровень {Level}, сила {Strength}";
+        }
     }
 }

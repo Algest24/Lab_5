@@ -1,16 +1,19 @@
 ﻿using System;
 
-public class Mage : Character
+namespace Lab5
 {
-    public int Mana { get; set; }
-
-    public Mage(string name, double health, int level, int mana) : base(name, health, level)
+    public class Mage : Character
     {
-        Mana = mana;
-    }
+        public int Mana { get; set; }
 
-    public override string GetInfo()
-    {
-        return $"[Маг] {Name}: HP {Health}, уровень {Level}, мана {Mana}";
+        public Mage(string name, double health, int level, int mana) : base(name, health, level)
+        {
+            Mana = mana;
+        }
+
+        public override string GetInfo()
+        {
+            return $"[Маг] {Name}: HP {Health}, уровень {Level}, мана {Mana}";
+        }
     }
 }
