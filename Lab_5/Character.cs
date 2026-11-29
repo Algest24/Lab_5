@@ -27,7 +27,7 @@ namespace Lab_5
 
         public int Health
         {
-            get { return _health; }
+            get { return (int)_health; }
             set { _health = value; }
         }
 
