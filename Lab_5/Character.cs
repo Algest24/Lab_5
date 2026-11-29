@@ -3,10 +3,10 @@
 public abstract class Character
 {
     private string _name;
-    private int _health;
+    private double _health;
     private int _level;
 
-    protected Character(string name, int health, int level)
+    protected Character(string name, double health, int level)
     {
         _name = name;
         _health = health;
