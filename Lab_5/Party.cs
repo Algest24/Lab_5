@@ -1,6 +1,10 @@
 ﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
 
-namespace Lab5
+namespace Lab_5
 {
     public class Party
     {
@@ -23,9 +27,9 @@ namespace Lab5
             return _members;
         }
 
-        public int TotalHealth()
+        public double TotalHealth()
         {
-            int sum = 0;
+            double sum = 0;
             foreach (Character c in _members)
                 sum += c.Health;
             return sum;
