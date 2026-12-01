@@ -8,7 +8,7 @@ namespace Lab_5
 {
     public class Party
     {
-        private List<Character> _members = new List<Character>();
+        private List<Character> members = new List<Character>();
 
         public string Name { get; set; }
 
@@ -19,18 +19,18 @@ namespace Lab_5
 
         public void AddMember(Character character)
         {
-            _members.Add(character);
+            members.Add(character);
         }
 
         public List<Character> GetMembers()
         {
-            return _members;
+            return members;
         }
 
         public double TotalHealth()
         {
             double sum = 0;
-            foreach (Character c in _members)
+            foreach (Character c in members)
                 sum += c.Health;
             return sum;
         }
