@@ -8,33 +8,33 @@ namespace Lab_5
 {
     public abstract class Character
     {
-        private string _name;
-        private double _health;
-        private int _level;
+        private string name;
+        private double health;
+        private int level;
 
         protected Character(string name, double health, int level)
         {
-            _name = name;
-            _health = health;
-            _level = level;
+            this.name = name;
+            this.health = health;
+            this.level = level;
         }
 
         public string Name
         {
-            get { return _name; }
-            set { _name = value; }
+            get { return name; } 
+            set { name = value; }
         }
 
-        public int Health
+        public double Health
         {
-            get { return (int)_health; }
-            set { _health = value; }
+            get { return health; }
+            set { health = value; }
         }
 
         public int Level
         {
-            get { return _level; }
-            set { _level = value; }
+            get { return level; }
+            set { level = value; }
         }
 
         public abstract string GetInfo();
